@@ -165,6 +165,7 @@ import { site } from "../data/site";
             <h3 id="contact-heading">{site.contact.heading}</h3>
             <div class="caption-columns">
               <p>{site.contact.text}</p>
+
               <div>
                 <a class="email-link" href={`mailto:${site.contact.email}`}>
                   {site.contact.email} ↗
@@ -179,6 +180,7 @@ import { site } from "../data/site";
                   ))}
                 </ul>
               </div>
+              <p class="contact-note">{site.contact.note}</p>
             </div>
           </section>
         </section>

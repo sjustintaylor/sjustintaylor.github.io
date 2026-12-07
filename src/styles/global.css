@@ -293,9 +293,8 @@ a:focus-visible {
   font-style: italic;
   line-height: 1.4;
 }
-.caption-columns > :last-child {
-  border-left: 1px solid var(--rule);
-  padding-left: 14px;
+.contact-note {
+  grid-column: 1 / -1;
 }
 .email-link {
   overflow-wrap: anywhere;
@@ -432,10 +431,6 @@ a:focus-visible {
   .caption-columns {
     grid-template-columns: 1fr;
     gap: 8px;
-  }
-  .caption-columns > :last-child {
-    border-left: 0;
-    padding-left: 0;
   }
 }
 @media (prefers-reduced-motion: reduce) {
