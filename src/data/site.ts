@@ -101,6 +101,7 @@ export const site = {
   contact: {
     heading: "Let's stay in touch",
     text: "A friendly hello, a shared curiosity, or a note in passing - I look forward to hearing from you. The emails go to my personal email, and I read each one",
+    note: `(If you're "John Smith from Corporate Corporation" emailing to sell me SEO or some other garbage, don't bother. This isn't a business and I don't care about SEO. It's obvious you wrote the email with AI and it is about as personal as a morgue. It's going straight to spam, and I'm reporting your domain to as many blacklists as I can)`,
     email: "hello@sjustintaylor.me",
     links: [
       { label: "GitHub", href: "https://github.com/sjustintaylor" },
